@@ -1,0 +1,19 @@
+# legal-matter-notification-fanout-fanout-legaltech-python-x
+
+> Fan out signed matter notices and schedule deadline follow-up with Python.
+
+## What this repository proves
+
+User outcome: A typed matter-to-subscriber pipeline with queue delivery and scheduled deadline follow-up.
+Use case: legal-notification-fanout
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.publish`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack, cron.create
+Runnable entry points: see README.md
+Verification sources: `test_notification_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
